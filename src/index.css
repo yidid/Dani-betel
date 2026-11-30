@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F9F8F6;
+  --color-warm-stone: #ECE9E2;
+  --color-slate-mist: #DCE2E8;
+  --color-charcoal: #262523;
+  --color-muted: #6C6963;
+  --color-crimson: #8D2B2B;
+  --color-ochre: #B99242;
+  --color-hairline: #DEDAD3;
+
+  --font-serif: "Noto Serif Ethiopic", "Cormorant Garamond", Georgia, serif;
+  --font-script: "Noto Serif Ethiopic", "Allura", Georgia, serif;
+  --font-sans: "Noto Sans Ethiopic", "Inter", system-ui, -apple-system, sans-serif;
+  --font-ethiopic: "Noto Sans Ethiopic", "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F9F8F6;
+    color: #262523;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-script {
+    font-family: var(--font-script);
+  }
+
+  .font-ethiopic {
+    font-family: var(--font-ethiopic);
+  }
+
+  :focus-visible {
+    outline: 2px solid #262523;
+    outline-offset: 3px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
