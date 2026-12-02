@@ -1,0 +1,32 @@
+import React from "react";
+import { weddingData } from "../data/weddingData";
+
+export default function Footer() {
+  const { groom, bride, wedding, meta } = weddingData;
+
+  return (
+    <footer className="bg-[#F9F8F6] border-t border-[#DEDAD3] py-7 px-4 sm:px-8">
+      <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center">
+        <div className="flex items-center justify-center">
+          <img
+            src="/images/logo.png"
+            alt={`${groom.name} እና ${bride.name} ሎጎ`}
+            className="h-12 w-auto object-contain mix-blend-multiply"
+          />
+        </div>
+
+        <p className="font-serif italic text-xl sm:text-2xl text-[#262523]">
+          {groom.firstName} {weddingData.hero.conjunction} {bride.firstName}
+        </p>
+
+        <p className="text-xs text-[#6C6963]">
+          <span className="font-ethiopic mr-1.5 text-[#8D2B2B]">
+            {meta.geezTitle}
+          </span>
+          &middot; {wedding.date}
+        </p>
+      </div>
+    </footer>
+  );
+}
+
