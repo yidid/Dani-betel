@@ -276,9 +276,9 @@ export const weddingData = {
     commentPlaceholder: "ለሙሽሮቹ መልካም ምኞትዎን ይጻፉ...",
     submitLabel: "ይላኩ",
     successMessage:
-      "መልካም ምኞትዎ በሚስጥር ለሙሽሮቹ ተልኳል። ስለ መልካም ጸሎትዎ እናመሰግናለን!",
-    privacyNote:
-      "ይህ መልእክት ለሌሎች እንግዶች አይታይም፤ ለሙሽራውና ለሙሽራይቱ ብቻ የተቀመጠ ነው።",
+      "መልካም ምኞትዎ በሚስጥር ለሙሽሮቹ ተልኳል። ",
+
+
   },
 
   navigation: [
