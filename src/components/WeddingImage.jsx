@@ -34,7 +34,7 @@ export default function WeddingImage({
   }, [src]);
 
   return (
-    <div className={`relative overflow-hidden bg-[#E8E4DC] ${className}`}>
+    <div className={`relative overflow-hidden bg-[#F5DEC9] ${className}`}>
       {src && status !== "missing" && (
         <img
           ref={imgRef}
@@ -51,10 +51,16 @@ export default function WeddingImage({
 
       {status !== "loaded" && !isBackground && (
         <div
-          className="absolute inset-0 flex flex-col items-center justify-center p-5 text-center select-none bg-gradient-to-br from-[#F3F0EA] via-[#EAE6DF] to-[#E2DDD4] text-[#262523]"
+          className="absolute inset-0 flex flex-col items-center justify-center p-5 text-center select-none bg-[radial-gradient(circle_at_center,#FFFDF9_0%,#F9E8DA_68%,#F2D8C2_100%)] text-[#2E221B]"
           role="img"
           aria-label={alt || placeholderLabel || "የሰርግ ፎቶ"}
         >
+          {/* Delicate Gold Inset Frame */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-3 border border-[#DAA520]/30"
+          />
+
           {showSefedCorner && (
             <img
               src="/images/sefed-bottom-right.png"
@@ -64,17 +70,27 @@ export default function WeddingImage({
             />
           )}
 
-          <div className="relative z-10 flex flex-col items-center">
-            <EthiopianCrossIcon className="w-6 h-6 text-[#8D2B2B]/70 mb-2" />
+          <div className="relative z-10 flex flex-col items-center max-w-[210px]">
+            <div className="w-11 h-11 rounded-full bg-white/85 border border-[#DAA520]/55 shadow-[0_6px_16px_rgba(218,165,32,0.16)] flex items-center justify-center mb-3">
+              <EthiopianCrossIcon className="w-5 h-5 text-[#DAA520]" />
+            </div>
+
             {scriptNote ? (
-              <p className="font-script text-2xl sm:text-3xl leading-tight text-[#262523]/75 whitespace-pre-line">
+              <p className="font-script text-2xl sm:text-3xl leading-tight text-[#2E221B]/80 whitespace-pre-line">
                 {scriptNote}
               </p>
             ) : (
               placeholderLabel && (
-                <p className="font-serif italic text-base sm:text-lg text-[#6C6963]">
-                  {placeholderLabel}
-                </p>
+                <>
+                  <p className="font-serif text-sm sm:text-base font-medium text-[#7A5922] leading-snug">
+                    {placeholderLabel}
+                  </p>
+                  <div className="mt-2.5 flex items-center justify-center gap-1.5 w-20">
+                    <span className="flex-1 h-px bg-gradient-to-r from-transparent to-[#DAA520]/70" />
+                    <span className="w-1 h-1 rotate-45 bg-[#DAA520]" />
+                    <span className="flex-1 h-px bg-gradient-to-l from-transparent to-[#DAA520]/70" />
+                  </div>
+                </>
               )
             )}
           </div>

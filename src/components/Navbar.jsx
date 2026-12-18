@@ -39,8 +39,8 @@ export default function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 ${
         scrolled || mobileOpen
-          ? "bg-[#F9F8F6]/95 backdrop-blur-md border-b border-[#DEDAD3] shadow-[0_2px_16px_rgba(38,37,35,0.05)]"
-          : "bg-[#F9F8F6]/75 backdrop-blur-sm border-b border-[#DEDAD3]/40"
+          ? "bg-[#FDF6F0]/95 backdrop-blur-md border-b border-[#DAA520]/45 shadow-[0_2px_18px_rgba(218,165,32,0.12)]"
+          : "bg-[#FDF6F0]/80 backdrop-blur-sm border-b border-[#DAA520]/25"
       }`}
     >
       <nav
@@ -68,7 +68,7 @@ export default function Navbar() {
               <a
                 href={item.href}
                 onClick={(e) => handleNavClick(e, item.href)}
-                className="text-xs font-medium text-[#6C6963] hover:text-[#262523] transition-colors"
+                className="text-xs font-medium text-[#6D584B] hover:text-[#DAA520] transition-colors"
               >
                 {item.label}
               </a>
@@ -77,11 +77,11 @@ export default function Navbar() {
         </ul>
 
         {/* Right Cultural Subtitle */}
-        <div className="hidden md:flex items-center gap-2 text-xs text-[#6C6963]">
-          <span className="font-ethiopic font-medium text-[#8D2B2B]">
+        <div className="hidden md:flex items-center gap-2 text-xs text-[#6D584B]">
+          <span className="font-ethiopic font-medium text-[#DAA520]">
             {weddingData.meta.geezTitle}
           </span>
-          <span aria-hidden="true">&middot;</span>
+          <span aria-hidden="true" className="text-[#DAA520]">&middot;</span>
           <span>{weddingData.meta.topRightTag}</span>
         </div>
 
@@ -92,7 +92,7 @@ export default function Navbar() {
           aria-expanded={mobileOpen}
           aria-controls="mobile-menu"
           aria-label={mobileOpen ? "ዝርዝር ዝጋ" : "ዝርዝር ክፈት"}
-          className="md:hidden inline-flex items-center justify-center w-9 h-9 text-[#262523] hover:bg-[#ECE9E2] transition-colors"
+          className="md:hidden inline-flex items-center justify-center w-9 h-9 text-[#2E221B] hover:bg-[#F5DEC9] transition-colors"
         >
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
@@ -106,15 +106,15 @@ export default function Navbar() {
             animate={prefersReducedMotion ? { opacity: 1 } : { opacity: 1, height: "auto" }}
             exit={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="md:hidden overflow-hidden bg-[#F9F8F6] border-b border-[#DEDAD3]"
+            className="md:hidden overflow-hidden bg-[#FDF6F0] border-b border-[#DAA520]/40"
           >
-            <ul className="px-6 py-3 flex flex-col divide-y divide-[#DEDAD3]/60">
+            <ul className="px-6 py-3 flex flex-col divide-y divide-[#DAA520]/20">
               {weddingData.navigation.map((item) => (
                 <li key={item.href}>
                   <a
                     href={item.href}
                     onClick={(e) => handleNavClick(e, item.href)}
-                    className="block py-3 text-sm text-[#262523]"
+                    className="block py-3 text-sm text-[#2E221B] hover:text-[#DAA520]"
                   >
                     {item.label}
                   </a>

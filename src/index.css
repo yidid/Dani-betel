@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #F9F8F6;
-  --color-warm-stone: #ECE9E2;
-  --color-slate-mist: #DCE2E8;
-  --color-charcoal: #262523;
-  --color-muted: #6C6963;
-  --color-crimson: #8D2B2B;
-  --color-ochre: #B99242;
-  --color-hairline: #DEDAD3;
+  --color-paper: #FDF6F0;
+  --color-warm-stone: #F9E8DA;
+  --color-slate-mist: #F5DEC9;
+  --color-charcoal: #2E221B;
+  --color-muted: #6D584B;
+  --color-crimson: #C87654;
+  --color-ochre: #DAA520;
+  --color-hairline: #E8D6C5;
 
   --font-serif: "Noto Serif Ethiopic", "Cormorant Garamond", Georgia, serif;
   --font-script: "Noto Serif Ethiopic", "Allura", Georgia, serif;
@@ -20,8 +20,8 @@
   html {
     scroll-behavior: smooth;
     font-family: var(--font-sans);
-    background-color: #F9F8F6;
-    color: #262523;
+    background-color: #FDF6F0;
+    color: #2E221B;
     overflow-x: clip;
   }
 
@@ -43,7 +43,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid #262523;
+    outline: 2px solid #DAA520;
     outline-offset: 3px;
   }
 }

@@ -5,7 +5,7 @@ import React from "react";
  * matching the editorial pencil-sketch style.
  */
 export function EthiopianCrossEtching({
-  className = "w-32 h-40 text-[#262523]/25",
+  className = "w-32 h-40 text-[#DAA520]/40",
 }) {
   return (
     <svg
@@ -60,7 +60,7 @@ export function EthiopianCrossEtching({
 /**
  * Small crisp Ethiopian Orthodox cross icon for navigation & details.
  */
-export function EthiopianCrossIcon({ className = "w-5 h-5 text-[#262523]" }) {
+export function EthiopianCrossIcon({ className = "w-5 h-5 text-[#DAA520]" }) {
   return (
     <svg
       viewBox="0 0 48 48"

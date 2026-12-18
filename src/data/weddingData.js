@@ -22,18 +22,18 @@ export const weddingData = {
   },
 
   hero: {
-    eyebrow: "በልዑል እግዚአብሔር ፈቃድ",
+    eyebrow: "በልዑል እግዚአብሔር ፈቃድ የልጆቻችን",
     conjunction: "እና",
     scrollLabel: "",
     sideNote: "ሁለት ልቦች\nአንድ ጉዞ\nለዘላለም",
-    image: "/images/heri.png",
+    image: "/images/hero.png",
     imageAlt: "ዳንኤል ወ/ሰንበት እና ቤቴል ጥበቡ በባህላዊ የኢትዮጵያ ልብስ",
   },
 
   welcome: {
     eyebrow: "እንኳን ደህና መጡ",
     heading: "በመገኘትዎ እጅግ ደስ ብሎናል።",
-    body: "የጋብቻ ሥነ-ሥርዓት የሚፈፀመው ጥር 09/2019 ዓ.ም",
+    body: "የጋብቻ ሥነ-ሥርዓት የሚፈፀመው ጥር 09/2019 ዓ.ም ነው ። ",
     signature: "ዳንኤል እና ቤቴል",
     cardNote: "መልካም\nዘመን\nከፊታችን",
     quote: "«አንድ እምነት፣\nአዲስ ጅማሬ»",
@@ -120,7 +120,7 @@ export const weddingData = {
         venue: "4ኪሎ መንበረ ጸባኦት ቅድስት ሥላሴ ቤተ ክርስቲያን",
         address: "አዲስ አበባ ፣ 4ኪሎ",
         details:
-          "እንግዶችና ቤተሰቦች በቅድስት ሥላሴ ቤተ ክርስቲያን አጸድ ተገኝተው ሙሽሮቹን የሚቀበሉበት ሰዓት።",
+          "እንግዶችና ቤተሰቦች በቅድስት ሥላሴ ቤተ ክርስቲያን አጸድ ተገኝተው የቤተ ክርስቲያን መርሃግብሩን የሚከታተሉበት ሰዓት ነው።",
         note: "ነጭ ባህላዊ የሀበሻ ልብስ ወይም ነጠላ ይመከራል።",
         hasMap: true,
         mapType: "church",
@@ -151,7 +151,7 @@ export const weddingData = {
         venue: "መካነ ቅዱሳን ኢያቄም ወሐና ቤ/ክ ምስራቀ ጸሐይ አዳራሽ",
         address: "አዲስ አበባ ፣ ኮተቤ",
         details:
-          "የተከበሩ እንግዶች በኮተቤ ምስራቀ ጸሐይ አዳራሽ ተገኝተው ቦታቸውን የሚይዙበትና ሞቅ ያለ አቀባበል የሚደረግበት ሰዓት።",
+          "የተከበሩ እንግዶች በአዳራሹ ተገኝተው ቦታቸውን የሚይዙበትና ለሙሽሮቹ አቀባበል የሚደረግበት ሰዓት።",
         note: "በአዳራሹ በቂ የመኪና ማቆሚያ ይገኛል።",
         hasMap: true,
         mapType: "reception",
@@ -176,10 +176,12 @@ export const weddingData = {
   },
 
   invitationCard: {
-    blessingLine: "በልዑል እግዚአብሔር ፈቃድና በረከት",
+    blessingLine: `"እግዚአብሔር ያጣመረውን እንግዲህ ሰው አይለየው።" ማቴ 19÷6`,
     subtitle: "ምሥጢረ ቁርባን · የሰርግ ጥሪ",
     message:
-      "በልዑል እግዚአብሔር በረከት እንዲሁም በቤተሰቦቻችን ፍቅርና ጸሎት፣ የቅዱስ ጋብቻችንን ዕለት አብረውን እንዲያከብሩ በአክብሮት ተጋብዘዋል።",
+      "የማክበር ሰላምታችንን እያቀረብን የልጆቻችን ",
+    message2:
+      "የጋብቻ ሥነ-ስርዐት የሚፈጸመው እሁድ ጥር 09 ቀን 2019 ዓ.ም በአራት ኪሎ መንበረ ጸባኦት ቅድስት ሥላሴ ቤተክርስቲያን ስለሆነ በዚሁ ዕለት በኮተቤ መካነ ቅዱሳን ኢያቄም ወሐና ቤተክርስቲያን በሚገኘው .........ሰንበቴ ማህበር ባዘጋጀነው የምሳ ግብዣ ከቀኑ 7፡00 ተገኝተው የድስታችን ተካፋይ ይሆኑ ዘንድ በአክብሮት ጠርተኖታል። ",
     closingBlessing: "ስለሚገኙልን እናመሰግናለን!",
   },
 
@@ -195,10 +197,96 @@ export const weddingData = {
 
 
 
+  gallery: {
+    eyebrow: "የትዝታ ማኅደር | ዳኒ እና ቤቲ",
+    heading: "የፎቶ አልበም",
+
+    categories: [
+      { id: "all", label: "ሁሉም ፎቶዎች" },
+      { id: "couple", label: "ሙሽሮቹ" },
+      { id: "ceremony", label: "ሥርዓተ ተክሊል" },
+      { id: "family", label: "ቤተሰብ እና ትውፊት" },
+    ],
+    items: [
+      {
+        id: "gallery-hero",
+        src: "/images/hero.png",
+        alt: "ዳንኤል ወ/ሰንበት እና ቤቴል ጥበቡ በባህላዊ የኢትዮጵያ ልብስ",
+        caption: "ሙሽሮቹ በባህላዊ የኢትዮጵያ ልብስ",
+        category: "couple",
+        categoryLabel: "ሙሽሮቹ",
+        featured: true,
+      },
+      {
+        id: "gallery-1",
+        src: "/images/heri.png",
+        alt: "የሙሽራው ዳንኤል ወ/ሰንበት ፎቶ",
+        caption: "የሙሽራው ግርማ እና ደስታ",
+        category: "couple",
+        categoryLabel: "ሙሽሮቹ",
+        featured: false,
+      },
+      {
+        id: "gallery-2",
+        src: "/images/2.jpg",
+        alt: "የሙሽራይቱ ቤቴል ጥበቡ ፎቶ",
+        caption: "የሙሽራይቱ ውበት እና ጸጋ",
+        category: "couple",
+        categoryLabel: "ሙሽሮቹ",
+        featured: false,
+      },
+      {
+        id: "gallery-3",
+        src: "/images/3.png",
+        alt: "በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን የሥርዓተ ተክሊል ፎቶ",
+        caption: "በቅድስት ሥላሴ ቤተ ክርስቲያን",
+        category: "ceremony",
+        categoryLabel: "ሥርዓተ ተክሊል",
+        featured: false,
+      },
+      {
+        id: "gallery-4",
+        src: "/images/4.png",
+        alt: "የሙሽሮቹ የእጮኝነት ትዝታ ፎቶ",
+        caption: "የተባረከ የፍቅር ጉዞ",
+        category: "ceremony",
+        categoryLabel: "ሥርዓተ ተክሊል",
+        featured: false,
+      },
+      {
+        id: "gallery-5",
+        src: "/images/2.png",
+        alt: "ከቤተሰብ እና ከሚዜዎች ጋር የተነሳ የሰርግ ፎቶ",
+        caption: "ከተወዳጅ ቤተሰቦች እና ሚዜዎች ጋር",
+        category: "family",
+        categoryLabel: "ቤተሰብ እና ትውፊት",
+        featured: false,
+      },
+    ],
+  },
+
+  comments: {
+    eyebrow: "የግል መልካም ምኞት · ለሙሽራውና ለሙሽራይቱ",
+    heading: "ለሙሽሮቹ መልካም ምኞት ይጻፉ",
+    subheading:
+      "ስምዎን እና የጸሎት ወይም የደስታ መልእክትዎን ይጻፉ። መልእክቱ በሚስጥር ለሙሽራውና ለሙሽራይቱ ብቻ ይደርሳል።",
+    nameLabel: "ስም",
+    namePlaceholder: "ሙሉ ስምዎን ያስገቡ",
+    commentLabel: "አስተያየት / መልካም ምኞት",
+    commentPlaceholder: "ለሙሽሮቹ መልካም ምኞትዎን ይጻፉ...",
+    submitLabel: "ይላኩ",
+    successMessage:
+      "መልካም ምኞትዎ በሚስጥር ለሙሽሮቹ ተልኳል። ስለ መልካም ጸሎትዎ እናመሰግናለን!",
+    privacyNote:
+      "ይህ መልእክት ለሌሎች እንግዶች አይታይም፤ ለሙሽራውና ለሙሽራይቱ ብቻ የተቀመጠ ነው።",
+  },
+
   navigation: [
     { label: "መግቢያ", href: "#home" },
     { label: "የሰርጉ ቆጠራ", href: "#countdown" },
     { label: "የጥሪ ካርድ", href: "#invitation" },
     { label: "የዕለቱ መርሐ ግብር", href: "#program" },
+    { label: "ፎቶዎች", href: "#gallery" },
+    { label: "መልካም ምኞት", href: "#comments" },
   ],
 };
